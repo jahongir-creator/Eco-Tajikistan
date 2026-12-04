@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1E6B45" />
+  <circle cx="256" cy="256" r="196" fill="#165335" />
+  <!-- Pamir Mountains silhouette -->
+  <path d="M96 340L192 178L252 272L318 156L416 340H96Z" fill="#F7F4EC" />
+  <!-- Snow caps -->
+  <path d="M192 178L161 230L188 219L205 234L223 226L192 178Z" fill="#CFEAF3" />
+  <path d="M318 156L284 216L310 203L329 221L351 217L318 156Z" fill="#CFEAF3" />
+  <!-- Glacial river wave -->
+  <path d="M96 340C148 318 196 356 256 336C316 316 362 352 416 334V372C360 392 312 356 256 376C198 396 148 358 96 378V340Z" fill="#2A95B8" />
+  <!-- Leaf emblem -->
+  <path d="M256 108C256 108 308 130 308 176C308 205 285 228 256 228C227 228 204 205 204 176C204 130 256 108 256 108Z" fill="#7AD3A3" />
+  <path d="M256 130V214" stroke="#165335" stroke-width="8" stroke-linecap="round" />
+</svg>

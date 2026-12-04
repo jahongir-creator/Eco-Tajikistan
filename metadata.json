@@ -1,0 +1,6 @@
+{
+  "name": "ЭкоТоҷикистон",
+  "description": "Мобильное веб-приложение (PWA) для жителей Таджикистана: советы по экономии воды и энергии, эко-тест, факты о природе и ИИ-эко-помощник.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
